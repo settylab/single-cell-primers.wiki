@@ -20,9 +20,6 @@ A detailed description of single-cell RNA analysis is in [3](https://pubmed.ncbi
 ## Scanpy
 We extensively use `scanpy` for preprocessing and analysis. [scanpy](https://scanpy.readthedocs.io/en/stable/) has excellent tutorials and documentation and as mentioned before, this primer picks out the settings and tools that has worked best in our hands. 
 
-Additional tutorials for the TFCB course are available at [Lecture 18](https://github.com/FredHutch/tfcb_2021/tree/main/lectures/lecture18). Recording of the course lecture are available at [Lecture 18](https://www.youtube.com/watch?v=SV6uonFTdH4&list=PLL5MYKsIwlWgUiFeED60n-T3ovDHKdrKH&index=18) and [Lecture 19](https://www.youtube.com/watch?v=DTwd666DEPc&list=PLL5MYKsIwlWgUiFeED60n-T3ovDHKdrKH&index=19)
-
-
 ## Preprocessing
 
 ### Cell filtering
@@ -133,3 +130,9 @@ Jupyter notebook detailing all the analysis for the PBMC RNA dataset is availabl
 
 ## Alternative approaches
 Deep learning approaches such as [scVI](https://www.nature.com/articles/s41592-018-0229-2) provide an all-in-one generative model for imputation, batch effect correction and cell type label transfer. The key drawback of such approaches is that the reduced dimensional space from the auto encoder are bit of a black box with no easy to interpret what the dimensions represent. There is a lot of on-going work in understanding this black box and making the deep learning models more interpretable.
+
+
+## Additional reading 
+Additional tutorials for the TFCB course are available at [Lecture 18](https://github.com/FredHutch/tfcb_2021/tree/main/lectures/lecture18). Recording of the course lecture are available at [Lecture 18](https://www.youtube.com/watch?v=SV6uonFTdH4&list=PLL5MYKsIwlWgUiFeED60n-T3ovDHKdrKH&index=18) and [Lecture 19](https://www.youtube.com/watch?v=DTwd666DEPc&list=PLL5MYKsIwlWgUiFeED60n-T3ovDHKdrKH&index=19)
+
+A more technical treatment of the biases and correction approaches to single-cell RNA-seq data is available [here](https://github.com/settylab/single-cell-primers/blob/main/slides/single-cell-rna-seq.pdf)
