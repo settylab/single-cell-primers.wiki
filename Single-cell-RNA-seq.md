@@ -135,4 +135,4 @@ Deep learning approaches such as [scVI](https://www.nature.com/articles/s41592-0
 ## Additional reading 
 Additional tutorials for the TFCB course are available at [Lecture 18](https://github.com/FredHutch/tfcb_2021/tree/main/lectures/lecture18). Recording of the course lecture are available at [Lecture 18](https://www.youtube.com/watch?v=SV6uonFTdH4&list=PLL5MYKsIwlWgUiFeED60n-T3ovDHKdrKH&index=18) and [Lecture 19](https://www.youtube.com/watch?v=DTwd666DEPc&list=PLL5MYKsIwlWgUiFeED60n-T3ovDHKdrKH&index=19)
 
-A more technical treatment of the biases and correction approaches to single-cell RNA-seq data is available [here](https://github.com/settylab/single-cell-primers/blob/main/slides/single-cell-rna-seq.pdf)
+A more technical treatment of the biases and correction approaches to single-cell RNA-seq data is available [here](https://github.com/settylab/single-cell-primers/blob/main/slides/single-cell-rna-seq.pdf).
