@@ -74,4 +74,4 @@ Modeling of regulation, integration with RNA and cell type annotation of scATAC 
 
 ## Sample notebook - Putting it all together
 ArchR is written in R. We first run ArchR and export the relevant results. The R script for PBMC data is [here](https://github.com/settylab/single-cell-primers/blob/main/scripts/PBMC-ATAC-standalone-ArchR-preprocessing.R).
-Jupyter notebook detailing all the analysis for the PBMC ATAC dataset is available [here](https://github.com/settylab/Lab-wiki/blob/main/notebooks/PBMC-ATAC-standalone.ipynb).
+Jupyter notebook detailing all the analysis for the PBMC ATAC dataset is available [here](https://github.com/settylab/single-cell-primers/blob/main/notebooks/PBMC-ATAC-standalone.ipynb).
