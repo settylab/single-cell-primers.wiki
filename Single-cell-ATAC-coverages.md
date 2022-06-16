@@ -42,3 +42,7 @@ For each cell type, the following bigwig files will be generated
 1. `<celltype>_All.bw`: Coverage using all fragments
 2. `<celltype>_NFR.bw`: Coverage with NFR fragments (fragment length < 147)
 3. `<celltype>_NUC.bw`: Coverage with nucleosomal fragments (fragment length > 147)
+
+
+### Note
+Make sure all the necessary python packages and dependencies are installed as detailed in https://github.com/settylab/single-cell-primers/wiki#environment-set-up
