@@ -5,7 +5,7 @@ Coverage plots are a useful visualization to understand the accessibility change
 
 
 ## Generating Coverage plots
-The notebook [here] (https://github.com/settylab/single-cell-primers/blob/main/notebooks/ATAC-coverages.ipynb) details the generation of coverage plots from single-cell ATAC data. A bigwig file is generated for each cluster / cell-type which can then be browsed either using [IGV](https://software.broadinstitute.org/software/igv/) or [pyBigwig][https://github.com/deeptools/pyBigWig]. 
+The notebook [here](https://github.com/settylab/single-cell-primers/blob/main/notebooks/ATAC-coverages.ipynb) details the generation of coverage plots from single-cell ATAC data. A bigwig file is generated for each cluster / cell-type which can then be browsed either using [IGV](https://software.broadinstitute.org/software/igv/) or [pyBigwig][https://github.com/deeptools/pyBigWig]. 
 
 The following are the parameters necessary for using the notebook 
 
