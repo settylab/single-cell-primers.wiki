@@ -37,3 +37,8 @@ fragment_files = dict()
 # For human:
 chromsizes = '/fh/fast/setty_m/grp/lab-datasets/bonemarrow-tcell-dep-multiome/cr-arc-results/hg38.chrom.sizes'
 ```
+
+For each cell type, the following bigwig files will be generated 
+1. <celltype>_All.bw: Coverage using all fragments
+2. <celltype>_NFR.bw: Coverage with NFR fragments (fragment length < 147)
+3. <celltype>_NUC.bw: Coverage with nucleosomal fragments (fragment length > 147)
