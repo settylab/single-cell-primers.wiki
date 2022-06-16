@@ -61,11 +61,6 @@ UMAPs and force directed layouts colored by leiden and phenograph clusters for t
 [FIMO](http://meme-suite.org/doc/fimo.html) is used for motif identification from MACS2 peaks. [cisBP](http://meme-suite.org/doc/fimo.html) is used for motif database.
 
 
-### Coverage plots
-Coverage plots are a useful visualization to understand the accessibility changes at different loci. Coverage plots for a subset of clusters from the PBMC data at the RUNX1 locus is shown below.
-
-<img src="https://github.com/settylab/single-cell-primers/blob/main/images/coverage.png" alt="drawing" width="500"/>
-
 
 ### SEACells
 
