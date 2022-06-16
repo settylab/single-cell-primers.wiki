@@ -44,4 +44,5 @@ Can be downloaded from the UCSC utility directory here: http://hgdownload.soe.uc
 
 * [Single-cell RNA-seq](https://github.com/settylab/single-cell-primers/wiki/Single-cell-RNA-seq)
 * [Single-cell ATAC-seq](https://github.com/settylab/single-cell-primers/wiki/Single-cell-ATAC-seq)
+** [Single-cell ATAC-seq coverages](https://github.com/settylab/single-cell-primers/wiki/Single-cell-ATAC-coverages)
 * [Single-cell Multiome](https://github.com/settylab/single-cell-primers/wiki/Single-cell-Multiome)
