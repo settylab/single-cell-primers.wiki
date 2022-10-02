@@ -28,4 +28,4 @@ We will use the [10X PBMC dataset](https://support.10xgenomics.com/single-cell-m
 
 
 ## Multi-sample analysis
-To analyze multiple sample simultaneously, follow the RNA notebook here and the ArchR script here. ATAC modality notebook can be adopted from the single sample notebook.  
+To analyze multiple sample simultaneously, follow the RNA notebook [here](https://github.com/settylab/single-cell-primers/blob/main/notebooks/BM-multisample-multiome-RNA.ipynb) and the ArchR script [here](https://github.com/settylab/single-cell-primers/blob/main/scripts/BM-multisample-multiome-ATAC-ArchR-preprocessing.R). ATAC modality notebook can be adopted from the single sample notebook.  
