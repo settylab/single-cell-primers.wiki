@@ -1,6 +1,6 @@
 ## Introduction
 
-Single-cell multimode is another exciting technological advance using which we
+Single-cell multiome is another exciting technological advance using which we
 can measure the transcriptome and epigenome from the same cell.  While the
 quality of each modality is marginally lower than performing these
 experiments on separate cells, the ability to measure transcriptome + epigenome
